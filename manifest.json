@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "version": "20261226-d0ab040e",
+  "sha256": "a164b0a4ae37d9e5269cc119171a96e31d0f4bbd651efb8a242e910c106f08e4",
+  "size_bytes": 970960,
+  "url": "timetable-20261226-d0ab040e.sqlite.gz",
+  "generated_at": "2026-12-26T07:41:11+00:00",
+  "valid_from": "2026-12-25",
+  "valid_to": "2027-01-09",
+  "carriers_valid_to": {
+    "KM": "2027-01-09",
+    "SKM": "2027-01-09",
+    "LKA": "2027-01-09",
+    "WKD": "2026-12-31"
+  },
+  "sources": {
+    "pdp": {
+      "schedules_version": "a28f8e0f-61fb-4269-aaf9-799b73a6cc9a"
+    }
+  }
+}
